@@ -5,14 +5,6 @@ def create_app():
 
     @app.route("/")
     def home():
-        return {
-            "message": "Hello from Jenkins Demo App!"
-        }
-
-    @app.route("/health")
-    def health():
-        return {
-            "status": "UP"
-        }
+        return "Hello, Jenkins!"
 
     return app
